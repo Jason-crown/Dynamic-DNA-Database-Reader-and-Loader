@@ -1,0 +1,10 @@
+# Build output
+build/
+dnadb
+*.exe
+*.o
+
+# Editor backups
+*.save
+*.save.*
+*~
